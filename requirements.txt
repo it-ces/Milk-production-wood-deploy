@@ -1,5 +1,4 @@
 numpy
-pickle
 scipy
 pandas
 streamlit
